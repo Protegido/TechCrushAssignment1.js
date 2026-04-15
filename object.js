@@ -1,21 +1,5 @@
 //object is dictionary in python
 
-let students = [
-  { name: "Amara",  score: 45 },
-  { name: "Biodun", score: 72 },
-  { name: "Cynthia",score: 90 },
-];
-
-// Find first student who scored above 70
-let topStudent = students.find(s => s.score > 70);
-console.log(topStudent); 
-console.log("----------")
-// { name: "Biodun", score: 72 }
-
-
-let topStudents = students.filter(s => s.score > 70);
-console.log(topStudents); 
-console.log("----------")
 
 let phone = {brand : "Infinix",
     model : "Hot 50i",
